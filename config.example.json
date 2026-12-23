@@ -1,0 +1,15 @@
+{
+  "workspace": null,
+  "reference_video": null,
+  "reference_frame": null,
+  "brand_assets": {
+    "music": null,
+    "avatar": null,
+    "outro": null
+  },
+  "chatcut_templates": {
+    "chapter_progress": null,
+    "broll_portrait": null,
+    "broll_landscape": null
+  }
+}

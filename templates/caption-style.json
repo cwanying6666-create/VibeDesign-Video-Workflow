@@ -1,0 +1,23 @@
+{
+  "fontFamily": "Noto Sans SC",
+  "captionStyle": {
+    "version": 1,
+    "container": {
+      "fontSize": "42px",
+      "fontWeight": 500,
+      "lineHeight": 1.08,
+      "letterSpacing": "0px",
+      "textAlign": "center"
+    },
+    "token": {
+      "color": "#FFFFFF",
+      "textShadow": "0px 0.9px 1.2px rgba(0, 0, 0, 0.25), 0px 1.8px 3.3px rgba(0, 0, 0, 0.24), 0px 2.6px 6.5px rgba(0, 0, 0, 0.05)"
+    }
+  },
+  "layout": {
+    "left": 220,
+    "top": 1010,
+    "width": 1480,
+    "height": 58
+  }
+}

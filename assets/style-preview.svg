@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#F29AB9"/><stop offset=".48" stop-color="#AD8BD3"/><stop offset="1" stop-color="#663BCE"/></linearGradient></defs>
+  <rect x="0" y="0" width="960" height="540" fill="url(#bg)"/>
+  <g font-family="Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">
+    <path fill="#895283" d="M0 0h960v21H0z"/><path fill="#F9CA43" d="M0 0h410v21H0z"/>
+    <path d="M160 0v21M320 0v21M480 0v21M640 0v21M800 0v21" stroke="#fff" opacity=".4"/>
+    <text x="80" y="15">开场</text><text x="240" y="15">案例展示</text><text x="400" y="15">步骤一</text><text x="560" y="15">步骤二</text><text x="720" y="15">效果验证</text><text x="880" y="15">总结</text>
+  </g>
+  <rect x="57.6" y="48" width="844.8" height="444" rx="10" fill="#F7F5F0"/>
+  <rect x="74" y="65" width="812" height="25" rx="4" fill="#e9e5df"/>
+  <circle cx="88" cy="77" r="3.5" fill="#bbaab7"/><circle cx="100" cy="77" r="3.5" fill="#bbaab7"/><circle cx="112" cy="77" r="3.5" fill="#bbaab7"/>
+  <rect x="74" y="105" width="143" height="364" rx="6" fill="#eeeae3"/>
+  <g fill="#c5beb5"><rect x="92" y="130" width="94" height="8" rx="4"/><rect x="92" y="156" width="72" height="8" rx="4"/><rect x="92" y="182" width="83" height="8" rx="4"/></g>
+  <rect x="233" y="105" width="478" height="364" rx="6" fill="#fff"/>
+  <g font-family="Noto Sans SC, sans-serif" fill="#514657">
+    <text x="259" y="145" font-size="22" font-weight="700">设计演示</text>
+    <rect x="259" y="170" width="426" height="190" rx="8" fill="#e6dff2"/>
+    <rect x="281" y="192" width="179" height="146" rx="12" fill="#b2a1d0"/>
+    <rect x="474" y="192" width="189" height="64" rx="8" fill="#f7dfb1"/>
+    <rect x="474" y="270" width="189" height="68" rx="8" fill="#d8cced"/>
+    <rect x="259" y="383" width="280" height="10" rx="5" fill="#d5cbdc"/>
+    <rect x="259" y="407" width="193" height="10" rx="5" fill="#ded8e0"/>
+  </g>
+  <rect x="727" y="105" width="159" height="364" rx="6" fill="#fff"/>
+  <g fill="#d8cedf"><rect x="746" y="131" width="111" height="9" rx="4"/><rect x="746" y="163" width="91" height="9" rx="4"/><rect x="746" y="194" width="114" height="9" rx="4"/></g>
+  <circle cx="910.5" cy="489.5" r="38" fill="#c9afe5" stroke="#fff" stroke-width="2"/>
+  <circle cx="910.5" cy="478" r="12" fill="#fff" opacity=".9"/><path d="M886 512a25 25 0 0149 0" fill="#fff" opacity=".9"/>
+  <text x="480" y="525" text-anchor="middle" font-family="Noto Sans SC, sans-serif" font-size="21" font-weight="500" fill="#fff">这是一行与口播同步的字幕</text>
+</svg>
