@@ -18,7 +18,7 @@ git clone https://github.com/cwanying6666-create/VibeDesign-Video-Workflow.git ~
 
 1. 将本仓库中的 Skill 目录复制到 Codex 的 `~/.codex/skills/vibedesign-video-workflow`，或使用支持 Agent Skills 的宿主安装。
 2. 按 [连接说明](references/chatcut-setup.md) 添加 ChatCut 网页版 MCP 并完成授权。
-3. 提供原片、口播稿（可选）和 B-roll（可选），然后对 Agent 说：
+3. 提供原片并发出剪辑指令。Agent 会询问是否有口播稿和相关素材（例如 B-roll、截图或参考视频），两项均可省略。示例：
 
 > 用 VibeDesign-Video-Workflow 剪辑这段录屏，控制在三分钟左右，按口播稿插入 B-roll。
 

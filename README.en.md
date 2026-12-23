@@ -12,7 +12,7 @@ git clone https://github.com/cwanying6666-create/VibeDesign-Video-Workflow.git ~
 
 1. Copy the skill directory into `~/.codex/skills/vibedesign-video-workflow` or install it using a compatible Agent Skills host.
 2. Connect to ChatCut Web MCP and authorize access. See [setup](references/chatcut-setup.md).
-3. Provide a source video, an optional narration script and B-roll, then ask your agent to use the skill.
+3. Provide a source video and ask your agent to use the skill. The agent checks whether you have a narration script and related assets, such as B-roll or screenshots. Both are optional.
 
 ## Features
 
